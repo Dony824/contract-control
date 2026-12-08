@@ -19,7 +19,3 @@
 ## Запуск
 
 python src/main.py
-
-#123
-qweqweqwe
-qweqeqw
