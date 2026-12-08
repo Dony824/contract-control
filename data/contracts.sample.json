@@ -1,0 +1,18 @@
+[
+  {
+    "number": "Д-001",
+    "counterparty": "ООО Ромашка",
+    "sign_date": "2026-01-10",
+    "due_date": "2026-03-01",
+    "amount": 150000.0,
+    "status": "active"
+  },
+  {
+    "number": "Д-002",
+    "counterparty": "ИП Иванов",
+    "sign_date": "2026-01-05",
+    "due_date": "2026-02-01",
+    "amount": 50000.0,
+    "status": "overdue"
+  }
+]
